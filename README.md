@@ -10,6 +10,8 @@ Creator of [Border Collie Pedigree Database](https://bc-db.ru/)
 
 Creator of [Shagoved Quest](https://shagoved-quest.ru/)
 
+Creator of [Lapolenta](https://lapo-lenta.ru/)
+
 ## Technology (Frontend)
 
 * Strong expertise in Vue.js, Vuex, and Nuxt, with solid commercial development experience
